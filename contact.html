@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Sinchana</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Sinchana<span>.</span>Poojari</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <!-- END NAVBAR -->
+
+
+  <main>
+
+    <!-- Page hero -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-hero-label">Let's talk</p>
+        <h1>Get In <em>Touch</em></h1>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CONTACT SECTION
+         ============================================================ -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- ── LEFT: Contact Info ────────────────────────── -->
+          <div class="contact-info fade-in">
+            <h2>Let's build something <span class="accent">great</span> together.</h2>
+
+            <!-- EDIT CONTACT INTRO HERE -->
+            <p>
+              I'm currently open to freelance opportunities, internships, and full-time roles.
+              Whether you have a project idea, a question, or just want to say hello —
+              my inbox is always open.
+            </p>
+
+            <div class="contact-details">
+
+              <!-- EDIT EMAIL HERE -->
+              <div class="contact-detail">
+                <div class="contact-icon">✉</div>
+                <div class="contact-detail-text">
+                  <strong>Email</strong>
+                  <span>sinchupoojari0@gmail.com</span>
+                </div>
+              </div>
+
+              <!-- EDIT PHONE HERE -->
+              <div class="contact-detail">
+                <div class="contact-icon">✆</div>
+                <div class="contact-detail-text">
+                  <strong>Phone</strong>
+                  <!-- EDIT PHONE NUMBER HERE -->
+                  <span>
+                    <a href="tel:+917019676686" style="color:var(--accent);">+91 7019676686</a>
+                  </span>
+                </div>
+              </div>
+
+              <!-- EDIT LOCATION HERE -->
+              <div class="contact-detail">
+                <div class="contact-icon">◎</div>
+                <div class="contact-detail-text">
+                  <strong>Location</strong>
+                  <span>Sirsi, Uttara Kannada, Karnataka, India</span>
+                </div>
+              </div>
+
+              <!-- EDIT LINKEDIN HERE -->
+              <div class="contact-detail">
+                <div class="contact-icon">↗</div>
+                <div class="contact-detail-text">
+                  <strong>LinkedIn</strong>
+                  <span>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener"
+                       style="color:var(--accent);">linkedin.com/in/yourprofile</a>
+                  </span>
+                </div>
+              </div>
+
+              <!-- EDIT GITHUB HERE -->
+              <div class="contact-detail">
+                <div class="contact-icon">◈</div>
+                <div class="contact-detail-text">
+                  <strong>GitHub</strong>
+                  <span>
+                    <a href="https://github.com/sinchupoojari0-netizen" target="_blank" rel="noopener"
+                       style="color:var(--accent);">github.com/yourusername</a>
+                  </span>
+                </div>
+              </div>
+
+            </div><!-- /contact-details -->
+          </div><!-- /contact-info -->
+
+
+          <!-- ── RIGHT: Contact Form ───────────────────────── -->
+          <div class="contact-form fade-in fade-in-delay-1">
+
+            <!--
+              To actually send emails, connect this form to a service like:
+              - Formspree: change action="https://formspree.io/f/YOUR_ID" method="POST"
+              - EmailJS: use their JS SDK
+              - Netlify Forms: add netlify attribute to the form tag
+            -->
+            <form id="contact-form" novalidate>
+
+              <!-- Name field -->
+              <div class="form-group">
+                <label for="name">sinchana poojari</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="john"
+                  autocomplete="name"
+                />
+                <span class="form-error" id="name-error"></span>
+              </div>
+
+              <!-- Email field -->
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="john@example.com"
+                  autocomplete="email"
+                />
+                <span class="form-error" id="email-error"></span>
+              </div>
+
+              <!-- Message field -->
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  placeholder="Tell me about your project or idea..."
+                ></textarea>
+                <span class="form-error" id="message-error"></span>
+              </div>
+
+              <!-- Submit button -->
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                Send Message →
+              </button>
+
+              <!-- Success message (shown by JS on valid submit) -->
+              <div class="form-success" id="form-success">
+                ✓ Message sent! I'll get back to you soon.
+              </div>
+
+            </form>
+
+          </div><!-- /contact-form -->
+
+        </div><!-- /contact-grid -->
+
+
+        <!-- ============================================================
+             LOCATION MAP
+             Uses OpenStreetMap (free, no API key needed).
+             Sirsi coords: lat=14.6155, lon=74.8347
+             ============================================================ -->
+        <div class="map-section fade-in">
+          <div class="map-header">
+            <div>
+              <p class="section-label">Find me here</p>
+              <h3 class="map-title">Sirsi, Uttara Kannada, Karnataka</h3>
+            </div>
+            <a
+              href="https://www.google.com/maps/place/Sirsi,+Karnataka/@14.6155,74.8347,13z"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline"
+            >Open in Maps ↗</a>
+          </div>
+
+          <div class="map-frame-wrap">
+            <!-- EDIT LAT/LON IN THE IFRAME SRC TO CHANGE THE PIN LOCATION -->
+            <iframe
+              title="Sirsi, Uttara Kannada, Karnataka"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=74.7847%2C14.5655%2C74.8847%2C14.6655&layer=mapnik&marker=14.6155%2C74.8347"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+
+            <!-- Label overlay on map -->
+            <div class="map-pin-label">
+              <span class="map-pin-dot"></span>
+              Sirsi, Uttara Kannada, KA 581401, India
+            </div>
+          </div>
+        </div><!-- /map-section -->
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">© 2026 sinchana poojari. Built with ♥ and vanilla JS.</p>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener" title="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener" title="GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35
+              6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91
+              1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1
+              5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3
+              6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+
+  <script src="js/script.js"></script>
+</body>
+</html>

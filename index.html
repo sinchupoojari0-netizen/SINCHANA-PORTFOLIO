@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT PAGE TITLE HERE -->
+  <title>Sinchana Poojari – Full Stack Developer</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR  (copy this block to every page unchanged)
+       ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+
+      <!-- EDIT LOGO NAME HERE -->
+      <a href="index.html" class="nav-logo">Sinchana<span>.</span>Poojari</a>
+
+      <!-- Desktop nav links -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <nav class="nav-mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <!-- END NAVBAR -->
+
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+
+          <!-- Eyebrow label -->
+          <p class="hero-eyebrow">Available for opportunities</p>
+
+          <!-- EDIT NAME HERE -->
+          <h1 class="hero-name">
+            <span class="name-line">Sinchana</span>
+            <span class="name-line italic">Poojari</span>
+          </h1>
+
+          <!-- Typing animation title -->
+          <p class="hero-title">
+            <span id="typing-text">Full Stack Developer</span><span class="cursor"></span>
+          </p>
+
+          <!-- EDIT INTRO HERE -->
+          <p class="hero-intro">
+            Front-End Developer & UI/UX Designer crafting intuitive digital experiences.
+            I leverage AI tools to rapidly design and develop modern web applications.
+            Skilled in Full Stack Development, Oracle SQL, and Prompt Engineering.
+            Delivering scalable, user-focused solutions with speed and precision.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-cta">
+            <a href="projects.html" class="btn btn-primary">View Projects →</a>
+            <!-- The comment here refers to the PDF directly, but this link goes to the resume.html page -->
+            <a href="resume.html"btn btn-outline">View Resume ↓</a>
+            <a href="contact.html" class="btn btn-outline">Contact Me</a>
+          </div>
+
+        </div><!-- /hero-content -->
+      </div><!-- /container -->
+
+      <!-- Scroll indicator -->
+      <div class="scroll-hint">Scroll</div>
+
+    </section><!-- /hero -->
+
+
+    <!-- ============================================================
+         STATS BAR
+         ============================================================ -->
+    <section class="stats-bar">
+      <div class="container">
+        <div class="stats-grid">
+
+          <!-- EDIT STATS HERE -->
+          <div class="stat-item fade-in">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+
+          <div class="stat-item fade-in fade-in-delay-1">
+            <span class="stat-num">8.5</span>
+            <span class="stat-label">CGPA (BCA)</span>
+          </div>
+
+          <div class="stat-item fade-in fade-in-delay-2">
+            <span class="stat-num">5+</span>
+            <span class="stat-label">months Experience</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         FEATURED PROJECTS PREVIEW
+         ============================================================ -->
+    <section class="featured">
+      <div class="container">
+
+        <div class="section-title fade-in">
+          <p class="section-label">Selected work</p>
+          <h2>Featured Projects</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="featured-grid">
+
+          <!-- EDIT FEATURED PROJECT 1 HERE -->
+          <div class="card fade-in">
+            <p class="project-num">01</p>
+            <h3>PR Agency Website</h3>
+            <p class="project-desc">
+              A modern and responsive PR agency website built using React, Tailwind CSS, and Vite. 
+              Designed with a strong focus on UI/UX, delivering clean layouts, smooth interactions, 
+              and an engaging user experience.
+            </p>
+            <div class="project-stack">
+            <span class="stack-tag">React</span>
+             <span class="stack-tag">Tailwind CSS</span>
+             <span class="stack-tag">Vite</span>
+             <span class="stack-tag">Figma</span>
+             <span class="stack-tag">ChatGPT</span>
+            <span class="stack-tag">Claude</span>
+            <span class="stack-tag">VS Code</span>
+             </div>
+            <a href="projects.html" class="btn btn-outline">View Project →</a>
+         </div>
+
+          <!-- EDIT FEATURED PROJECT 2 HERE -->
+          <div class="card fade-in fade-in-delay-1">
+  <p class="project-num">02</p>
+  <h3>Patient Billing Report System</h3>
+  <p class="project-desc">
+    Developed a comprehensive patient billing and analytics report using SQL and Microsoft SSRS. 
+    The system provides insights into total billing, visit counts, revenue categorization, and 
+    patient-level analytics with dynamic filtering and structured reporting.
+  </p>
+  <div class="project-stack">
+    <span class="stack-tag">SQL</span>
+    <span class="stack-tag">Oracle SQL</span>
+    <span class="stack-tag">SSRS</span>
+    <span class="stack-tag">Report Builder</span>
+    <span class="stack-tag">Data Analytics</span>
+  </div>
+  <a href="projects.html" class="btn btn-outline">View Project →</a>
+</div>
+
+        </div><!-- /featured-grid -->
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER  (copy this block to every page unchanged)
+       ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+
+        <!-- EDIT COPYRIGHT NAME HERE -->
+        <p class="footer-copy">© 2025 Sinchana Poojari. Built with ♥ and vanilla JS.</p>
+
+        <!-- EDIT SOCIAL LINKS HERE -->
+        <div class="social-links">
+          <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener" title="LinkedIn">
+            <!-- LinkedIn icon (SVG inline) -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener" title="GitHub">
+            <!-- GitHub icon -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35
+              6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91
+              1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1
+              5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3
+              6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+
+  <script src="js/script.js"></script>
+</body>
+</html>
